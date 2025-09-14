@@ -24,10 +24,10 @@ public abstract class Person {
 	public void setName(String name) {
 		this.name = name;
 	}
-	
-	public abstract String getAddress() ;
-	
-	public abstract void setAddress(String address);
+
+    public abstract String getAddress();
+
+    public abstract void setAddress(String address);
 	
 	
 	public short getAge() {
